@@ -33,13 +33,13 @@ async function ladePersonen() {
 
 // ===== Meldungen vom Backend laden =====
 async function ladeMeldungen() {
-  const res = await fetch("http://localhost:3000/meldungen");
+  const res = await fetch("https://schuetzeninsider.onrender.com/meldungen");
   meldungen = await res.json();
 }
 
 // ===== Neue Meldung an Backend senden =====
 async function sendeMeldung(neueMeldung) {
-  const res = await fetch("http://localhost:3000/meldungen", {
+  const res = await fetch("https://schuetzeninsider.onrender.com/meldungen", {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
