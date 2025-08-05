@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Andreas Schuler",
+    "bild": "bilder/andreas-schuler.jpg"
+  },
+  {
+    "name": "Andreas Thut",
+    "bild": "bilder/andreas-thut.jpg"
+  },
+  {
+    "name": "Daniel Scharov",
+    "bild": "bilder/daniel-scharov.jpg"
+  },
+  {
+    "name": "Felix Werner",
+    "bild": "bilder/felix-werner.jpg"
+  },
+  {
+    "name": "Florian Kärcher",
+    "bild": "bilder/florian-kaercher.jpg"
+  },
+  {
+    "name": "Frank Liebhardt",
+    "bild": "bilder/frank-liebhardt.jpg"
+  },
+  {
+    "name": "Fritz Eberhardt",
+    "bild": "bilder/fritz-eberhardt.jpg"
+  },
+  {
+    "name": "Linus Münch",
+    "bild": "bilder/linus-muench.jpg"
+  },
+  {
+    "name": "Lukas Gröninger",
+    "bild": "bilder/lukas-groeninger.jpg"
+  },
+  {
+    "name": "Manuel Braig",
+    "bild": "bilder/manuel-braig.jpg"
+  },
+  {
+    "name": "Maximilian Lerch",
+    "bild": "bilder/maximilian-lerch.jpg"
+  },
+  {
+    "name": "Moritz Härle",
+    "bild": "bilder/moritz-haerle.jpg"
+  },
+  {
+    "name": "Noah Staudenrausch",
+    "bild": "bilder/noah-staudenrausch.jpg"
+  },
+  {
+    "name": "Simmon Krattenmacher",
+    "bild": "bilder/simmon-krattenmacher.jpg"
+  },
+  {
+    "name": "Valentin Grickscheit",
+    "bild": "bilder/valentin-grickscheit.jpg"
+  }
+]

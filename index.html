@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freundesmeldungen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div id="login" class="p-6 bg-white rounded shadow w-80 text-center">
+    <h1 class="text-2xl font-bold mb-4">🔒 Passwort eingeben</h1>
+    <input type="password" id="passwordInput" class="border p-2 w-full mb-4" placeholder="Passwort..." />
+    <button id="loginButton" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Einloggen</button>
+    <p id="errorMsg" class="text-red-500 mt-2 hidden">Falsches Passwort!</p>
+  </div>
+
+  <div id="content" class="hidden w-full max-w-2xl p-6 mx-auto">
+    <!-- Hier kommen später die Meldungen -->
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
